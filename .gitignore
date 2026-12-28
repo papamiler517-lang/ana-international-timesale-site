@@ -1,3 +1,9 @@
 .vercel
 dist/
 .wrangler/
+
+# 秘密情報（公開リポジトリなので必ず除外）
+.env
+.env.*
+!.env.example
+.npmrc
